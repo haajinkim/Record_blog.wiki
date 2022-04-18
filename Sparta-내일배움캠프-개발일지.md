@@ -379,6 +379,7 @@ print(count)
 
 # 사과의 갯수를 세어 보여줍니다.
 ```
+
 ```
 def count_fruits(target):
 	count = 0
