@@ -316,3 +316,80 @@ $.ajax({
 
 ```
 
+### 3주차 개발일지
++ 3-1 강
+let star_image = '⭐'.repeat(star)
+repeat()메서드는 문자열을 주어진 횟수만큼 반복해 붙인 새로운 문자열을 반복합니다.
+
++ 3-4 파이썬 기초공부 
+   + python 시작하기! venv 폴더 생겼는지 확인, 없으면 넣어줌
+python 은 직관적인 언어이다.
+변수 a = 2 b b=3 
+pritn(a+b+) 
+   + 자료형
+name = 'bob'  -- 문자열가능
+num = 12  -- 숫자가능
+is_number = True  -- True 또는 False 와 같은 'Boolean'형도 가능하다.
+   + list 형
+a_list = []
+a_list.append(1) - 리스트에 값을 넣는다
+   + Dicionary 형
+a_dict = {}
+a_dict = {'name':'bob', 'age':21 }
+Key와 value로 구성되어 있다.
+   + 함수
+```
+def sun_all(a,b,c):
+    return a+b+c+
+def mul(a,b):
+    return a*b
+
+result = sum_all(1,2,3) + mul(10,10)
+```
+   + 조건문
+```
+def oddeven(num):  # oddeven이라는 이름의 함수를 정의한다. num을 변수로 받는다.
+	if num % 2 == 0: # num을 2로 나눈 나머지가 0이면
+		 return True   # True (참)을 반환한다.
+	else:            # 아니면,
+		 return False  # False (거짓)을 반환한다.
+
+result = oddeven(20)
+# result의 값은 무엇일까요?
+```
+def is_adult(age):
+	if age > 20:
+		print('성인입니다')    # 조건이 참이면 성인입니다를 출력
+	else:
+		print('청소년이에요')  # 조건이 거짓이면 청소년이에요를 출력
+
+is_adult(30)
+# 무엇이 출력될까요?
+```
+   + 반복문
+```
+fruits = ['사과','배','배','감','수박','귤','딸기','사과','배','수박']
+
+count = 0
+for fruit in fruits:
+	if fruit == '사과':
+		count += 1
+
+print(count)
+
+# 사과의 갯수를 세어 보여줍니다.
+```
+```
+def count_fruits(target):
+	count = 0
+	for fruit in fruits:
+		if fruit == target:
+			count += 1
+	return count
+
+subak_count = count_fruits('수박')
+print(subak_count) #수박의 갯수
+
+gam_count = count_fruits('감')
+print(gam_count) #감의 갯수
+```
