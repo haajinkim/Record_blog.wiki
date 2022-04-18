@@ -364,8 +364,9 @@ def is_adult(age):
 		print('청소년이에요')  # 조건이 거짓이면 청소년이에요를 출력
 
 is_adult(30)
-# 무엇이 출력될까요?
 ```
+
+
    + 반복문
 ```
 fruits = ['사과','배','배','감','수박','귤','딸기','사과','배','수박']
@@ -377,8 +378,6 @@ for fruit in fruits:
 
 print(count)
 
-# 사과의 갯수를 세어 보여줍니다.
-```
 
 ```
 def count_fruits(target):
@@ -393,4 +392,3 @@ print(subak_count) #수박의 갯수
 
 gam_count = count_fruits('감')
 print(gam_count) #감의 갯수
-```
