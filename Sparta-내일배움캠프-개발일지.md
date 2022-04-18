@@ -357,3 +357,12 @@ def oddeven(num):  # oddeven이라는 이름의 함수를 정의한다. num을 �
 result = oddeven(20)
 # result의 값은 무엇일까요?
 ```
+if 와 else , elif 를 상황에 맞게 잘 사용.
+
+   + 반복문
+리스트의 요소를 하나씩 꺼내쓰는 형태
+주로 for, while
+while 은 무한루프 가능.
+
+ 
+
