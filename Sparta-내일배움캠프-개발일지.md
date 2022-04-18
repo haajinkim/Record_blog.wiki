@@ -357,34 +357,3 @@ def oddeven(num):  # oddeven이라는 이름의 함수를 정의한다. num을 �
 result = oddeven(20)
 # result의 값은 무엇일까요?
 ```
-def is_adult(age):
-	if age > 20:
-		print('성인입니다')    # 조건이 참이면 성인입니다를 출력
-	else:
-		print('청소년이에요')  # 조건이 거짓이면 청소년이에요를 출력
-
-is_adult(30)
-
-   + 반복문
-
-fruits = ['사과','배','배','감','수박','귤','딸기','사과','배','수박']
-
-count = 0
-for fruit in fruits:
-	if fruit == '사과':
-		count += 1
-
-print(count)
-
-def count_fruits(target):
-	count = 0
-	for fruit in fruits:
-		if fruit == target:
-			count += 1
-	return count
-
-subak_count = count_fruits('수박')
-print(subak_count) #수박의 갯수
-
-gam_count = count_fruits('감')
-print(gam_count) #감의 갯수
