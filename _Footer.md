@@ -1,1 +1,1 @@
-# 22.04.18 ~ 19 개발일지 (https://github.com/haajinkim/Record_blog/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+# 22.04.18 ~ 19 개발일지 (a)https://github.com/haajinkim/Record_blog/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80
